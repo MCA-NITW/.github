@@ -3,9 +3,9 @@ contact_links:
   - name: 🌐 Visit MCA NITW Organization
     url: https://github.com/MCA-NITW
     about: Explore our organization's repositories and projects
-  - name: 📚 Knowledge Base
-    url: https://github.com/MCA-NITW/knowledge-base
-    about: Access tutorials, articles, and learning resources
+  - name: 📚 Academic notes
+    url: https://github.com/MCA-NITW/Academic
+    about: Semester-wise notes, assignments and learning resources
   - name: 💬 Discussions
     url: https://github.com/orgs/MCA-NITW/discussions
     about: Join community discussions and ask questions
